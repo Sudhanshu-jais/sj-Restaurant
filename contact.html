@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | FoodieHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1 class="logo">FoodieHub</h1>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header>
+
+<section class="contact-page">
+  <h2 class="page-title">Contact Us</h2>
+
+  <div class="contact-wrapper">
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <div class="info-item">
+        <span>📍</span>
+        <p><strong>Address</strong><br>123 Food Street, City</p>
+      </div>
+
+      <div class="info-item">
+        <span>📞</span>
+        <p><strong>Phone</strong><br>+1 234 567 890</p>
+      </div>
+
+      <div class="info-item">
+        <span>📧</span>
+        <p><strong>Email</strong><br>support@foodiehub.com</p>
+      </div>
+
+      <div class="info-item">
+        <span>🕒</span>
+        <p><strong>Hours</strong><br>Mon – Sun, 10am – 11pm</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form" id="contactForm">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+      <button type="submit" class="send-msg-btn">Send Message</button>
+
+      <p id="formMsg"></p>
+    </form>
+
+  </div>
+</section>
+
+<!-- Map -->
+<section class="map-section">
+  <iframe
+    src="https://www.google.com/maps?q=New+York&output=embed"
+    loading="lazy">
+  </iframe>
+</section>
+
+<footer class="footer">
+  <p>© 2026 FoodieHub. All rights reserved.</p>
+</footer>
+
+<script src="js/cart-count.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

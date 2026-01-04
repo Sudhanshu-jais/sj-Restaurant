@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu | FoodieHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1 class="logo">FoodieHub</h1>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="menu-page">
+
+  <h2 class="page-title">Our Menu</h2>
+
+  <!-- Category Filter -->
+  <div class="menu-filters">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="pizza">Pizza</button>
+    <button class="filter-btn" data-category="burger">Burger</button>
+    <button class="filter-btn" data-category="pasta">Pasta</button>
+    <button class="filter-btn" data-category="drinks">Drinks</button>
+  </div>
+
+  <!-- Menu Items -->
+  <div class="menu-grid" id="menuGrid"></div>
+
+</section>
+
+<footer class="footer">
+  <p>© 2026 FoodieHub. All rights reserved.</p>
+</footer>
+
+<script src="js/menu.js"></script>
+</body>
+</html>
